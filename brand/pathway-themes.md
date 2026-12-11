@@ -67,27 +67,31 @@ gradient and may lean toward the track it features most.
 Edginess is a **dial, not a switch**. It rises with grade band, the same way
 the gradient moves along the pathway. Each level adds to the one before it.
 
-| Level | Audience | Backgrounds | Texture | Line and shadow | Imagery and tone |
+| Level | Audience | Backgrounds | Surfaces | Art | Imagery and tone |
 |---|---|---|---|---|---|
-| 0 | TK–5 | Light or soft mid-tones; full palette, soft and bright | None | Soft rounded shapes, thin outlines | Warm, playful, friendly shapes. Nothing dark or threatening. |
-| 1 | Middle school (6–8) | Some darker surfaces allowed | Light halftone | Bolder outlines, small offset shadows | Mischievous, not menacing (e.g. a cheeky robot mascot). Humor over danger. |
-| 2 | High school | Night canvas, ink-black panels | Halftone dots, posterized art | Heavy ink outlines, hard offset shadows | Full cyberpunk at the edge of space, drawn like an indie comic: panels, caption boxes, SFX lettering, collage cut from course art. Still classroom-appropriate. |
-| 3 | Parallax Labs / Vela | Same as level 2 | Same as level 2 | Same as level 2 | Outside tools built for high school and up. The top of the dial. |
+| 0 | TK–5 | Light or soft mid-tones; full palette, soft and bright | Rounded cards, thin outlines | Bright, friendly illustration | Warm, playful, friendly shapes. Nothing dark or threatening. |
+| 1 | Middle school (6–8) | Some darker surfaces allowed | Cards with a colored top edge | Playful illustration with some darker scenes | Mischievous, not menacing (e.g. a cheeky robot mascot). Humor over danger. |
+| 2 | High school | Night canvas, near-black "room" | Panels drawn as screens: title bar, thin border, faint scanlines, mono labels | Course board art used as-is, full color, never filtered or stretched | Full cyberpunk at the edge of space: the SOC rooms and monitor walls in the course art. Still classroom-appropriate. |
+| 3 | Parallax Labs / Vela | Same as level 2 | Same as level 2; the page reads as a wall of live SOC screens | Same as level 2 | Outside tools built for high school and up. The top of the dial. |
 
 Dial tokens (suggested defaults):
 
 | Token | L0 | L1 | L2 | L3 |
 |---|---|---|---|---|
-| `--stroke` (ink outline) | 0–1px | 2px | 4px | 4px |
-| `--drop` (hard offset shadow) | 0 | 4px | 8px | 8px |
-| Halftone dot opacity | 0 | 0.08 | 0.13 | 0.13 |
+| Canvas | light | light or Night | Night / room `#08080f` | Night / room `#08080f` |
+| Screen title bar + top edge in lean color | no | optional | yes | yes |
+| Scanline opacity | 0 | 0 | 0.025 | 0.025 |
 | Blurred glow, glass blur | never | never | never | never |
 
-**Comic print, not neon.** At every level, depth comes from ink outlines,
-flat color, halftone and hard offset shadows (no blur). Blurred glows and
-frosted glass read as cheesy and are not used. Art is posterized to the
-palette, inked, and halftoned; collage pieces get an ink border and a hard
-shadow.
+**The SOC wall, not neon.** At levels 2–3 the page looks like the operations
+rooms in the course art: a dark room lit by its screens. Panels are screens
+(title bar, mono labels, thin border, the TEST dashed / LIVE solid rules).
+Light comes from the art and the screen content itself, not from blurred
+glows or frosted glass, which read as cheesy. Art is used clean: original
+colors, original aspect ratio (crop with `cover`, never stretch), only
+darkened with a gradient where text sits on top. No comic-print effects
+(halftone, ink outlines, caption boxes): the art's quality comes from the
+artists who shaped it, and the site doesn't imitate a comic book.
 
 **Broad brands stay calm.** A brand that covers all grades (TK–12 and its
 stakeholders) stays at level 0–1 as a whole. The edgy layer is
