@@ -4,7 +4,7 @@ How the shared palette leans by **track** (what the course is about) and how
 much **edge** a design carries by **grade band** (who it is for). Use this file
 to place any new course, product, page or mascot.
 
-Base brand: [`vela/docs/brand.md`](https://github.com/parallax-labs-vela/vela/blob/main/docs/brand.md).
+Base brand: [`vela/docs/brand.md`](https://github.com/parallax-labs-hq/vela/blob/main/docs/brand.md).
 Nothing here overrides it: the palette, fonts and accessibility rules stay the
 same everywhere.
 

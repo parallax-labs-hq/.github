@@ -7,7 +7,7 @@ students see systems from both sides.
 
 ## Projects
 
-### 🛰 [Vela](https://github.com/parallax-labs-vela/vela)
+### 🛰 [Vela](https://github.com/parallax-labs-hq/vela)
 
 A SOC teaching platform where students monitor and defend real and sandboxed
 networks. BLUE, RED and PURPLE teams; a TEST sandbox and a LIVE mode for the

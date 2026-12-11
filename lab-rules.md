@@ -1,6 +1,6 @@
 # Parallax Labs: lab-wide rules
 
-These rules apply to **every repo** in `parallax-labs-vela`. Each repo's
+These rules apply to **every repo** in `parallax-labs-hq`. Each repo's
 `CLAUDE.md` points here and adds its own product-specific rules. Where a repo's
 rules are stricter, the stricter rule wins.
 
@@ -11,7 +11,7 @@ lab owner (milo). Claude drafts, researches and keeps docs consistent.
 
 - Parallax Labs is an independent project, outside school control.
 - **Personal accounts only.** Lab work uses the personal GitHub account
-  `p4r4114x`, the `parallax-labs-vela` org, and personal hosting/domains. Never
+  `p4r4114x`, the `parallax-labs-hq` org, and personal hosting/domains. Never
   a school account, school device, or school-side GitHub account.
 - Built on personal time and devices.
 - Classes adopt lab tools like any outside open-source tool (clone or fork the
@@ -41,7 +41,7 @@ lab owner (milo). Claude drafts, researches and keeps docs consistent.
 
 | Where | Convention | Example |
 |---|---|---|
-| GitHub | `parallax-labs-vela/<repo>` | `parallax-labs-vela/vela` |
+| GitHub | `parallax-labs-hq/<repo>` | `parallax-labs-hq/vela` |
 | Website | `<product>.parallax-labs.org` | `vela.parallax-labs.org` |
 | Containers | `<product>-<component>` | `vela-sensor`, `vela-ui` |
 | Env vars | `<PRODUCT>_UPPER_SNAKE` | `VELA_MODE=LIVE` |
@@ -95,7 +95,7 @@ git config user.email "367645209+p4r4114x@users.noreply.github.com"
 ### Git cheat sheet (Git Bash on Windows)
 
 ```bash
-git clone https://p4r4114x@github.com/parallax-labs-vela/<repo>.git
+git clone https://p4r4114x@github.com/parallax-labs-hq/<repo>.git
                                   # download a repo, signing in as p4r4114x
 git pull                          # get the latest before you start
 git status                        # see what changed

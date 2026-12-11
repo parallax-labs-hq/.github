@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-This repo holds the lab-wide rules and org profile for `parallax-labs-vela`.
+This repo holds the lab-wide rules and org profile for `parallax-labs-hq`.
 
 - **[lab-rules.md](lab-rules.md) is the source of truth** for rules that apply
   to every repo. Read it first.

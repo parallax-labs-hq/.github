@@ -9,7 +9,7 @@ policy and naming are made by the maintainer.
 - **Security problems:** see [SECURITY.md](SECURITY.md); do not open a public
   issue.
 - **Code or doc changes:** open an issue first to discuss, then a pull request.
-  Follow [lab-rules.md](https://github.com/parallax-labs-vela/.github/blob/main/lab-rules.md),
+  Follow [lab-rules.md](https://github.com/parallax-labs-hq/.github/blob/main/lab-rules.md),
   especially the naming conventions and the data rule: no real network data,
   student information or secrets, ever.
 
