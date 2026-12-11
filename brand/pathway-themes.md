@@ -118,4 +118,4 @@ applied per course or grade band inside it, never to the umbrella brand.
 | High school course boards | By course (table in section 2) | 2 |
 
 Open question: whether Computer Science Principles should lean anywhere, or
-stay the balanced foundation. Decided by milo.
+stay the balanced foundation. Decided by parallax.

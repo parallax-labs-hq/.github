@@ -5,7 +5,7 @@ These rules apply to **every repo** in `parallax-labs-hq`. Each repo's
 rules are stricter, the stricter rule wins.
 
 Owner: Parallax Labs. Decisions on pedagogy, policy and naming are made by the
-lab owner (milo). Claude drafts, researches and keeps docs consistent.
+lab owner (parallax). Claude drafts, researches and keeps docs consistent.
 
 ## 1. Independence and accounts
 
@@ -35,7 +35,7 @@ lab owner (milo). Claude drafts, researches and keeps docs consistent.
 - **Ask before changing any recorded decision.**
 - Small, reviewable changes, one topic per commit.
 - Explain every git command used (see section 7).
-- Use they/them for milo unless told otherwise.
+- Use they/them for parallax unless told otherwise.
 
 ## 4. Naming conventions
 
@@ -66,7 +66,7 @@ rosters, grades or photos. No secrets (`.env`, keys, tokens, passwords).
   (RFC 3849); MACs `00:00:5E:00:53:xx` (RFC 7042); domains under `.example`
   (RFC 2606).
 - Check `git diff --staged` before every commit.
-- If real data is ever committed, stop and tell milo. Deleting it in a new
+- If real data is ever committed, stop and tell parallax. Deleting it in a new
   commit does not remove it from history.
 
 ## 6. Authorized use
