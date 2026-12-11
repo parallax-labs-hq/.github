@@ -38,7 +38,7 @@ The course pathway reads left to right along the gradient:
 |---|---|---|
 | Dominant | Cyan, with blue undertones | Magenta |
 | Secondary | Purple | Purple |
-| Glow / rim light | Cyan | Magenta |
+| Accent (hard offset shadows, SFX lettering, stamps) | Cyan | Magenta |
 | Gradient for headings and buttons | cyan → purple | purple → magenta |
 | Feel | Connected, flowing, infrastructure | Watchful, high-stakes, adversarial |
 | Example art | Cool circuit tunnels, server rows | Walls of screens, magenta and red light |
@@ -46,17 +46,17 @@ The course pathway reads left to right along the gradient:
 Implementation tokens (CSS custom properties):
 
 ```css
+/* --lean-primary is also the accent for hard offset shadows and SFX lettering */
+
 /* Networking lean */
 --lean-primary: #22d3ee;
 --lean-secondary: #a78bfa;
 --lean-gradient: linear-gradient(90deg, #22d3ee, #a78bfa);
---lean-glow: rgba(34, 211, 238, 0.55);
 
 /* Cybersecurity lean */
 --lean-primary: #f472d0;
 --lean-secondary: #a78bfa;
 --lean-gradient: linear-gradient(90deg, #a78bfa, #f472d0);
---lean-glow: rgba(244, 114, 208, 0.55);
 ```
 
 A page that spans tracks (a lab home page, an org profile) uses the **full**
@@ -67,24 +67,30 @@ gradient and may lean toward the track it features most.
 Edginess is a **dial, not a switch**. It rises with grade band, the same way
 the gradient moves along the pathway. Each level adds to the one before it.
 
-| Level | Audience | Backgrounds | Texture | Glow | Imagery and tone |
+| Level | Audience | Backgrounds | Texture | Line and shadow | Imagery and tone |
 |---|---|---|---|---|---|
-| 0 | TK–5 | Light or soft mid-tones; full palette, soft and bright | None | None | Warm, playful, friendly shapes. Nothing dark or threatening. |
-| 1 | Middle school (6–8) | Some darker surfaces allowed | A little texture | Subtle, small | Mischievous, not menacing (e.g. a cheeky robot mascot). Humor over danger. |
-| 2 | High school | Night canvas, deep cinematic shadow | Film grain | Neon glow, rim light, glass | Full cyberpunk at the edge of space: hooded figures, walls of screens, circuitry, starfields. Still classroom-appropriate. |
+| 0 | TK–5 | Light or soft mid-tones; full palette, soft and bright | None | Soft rounded shapes, thin outlines | Warm, playful, friendly shapes. Nothing dark or threatening. |
+| 1 | Middle school (6–8) | Some darker surfaces allowed | Light halftone | Bolder outlines, small offset shadows | Mischievous, not menacing (e.g. a cheeky robot mascot). Humor over danger. |
+| 2 | High school | Night canvas, ink-black panels | Halftone dots, posterized art | Heavy ink outlines, hard offset shadows | Full cyberpunk at the edge of space, drawn like an indie comic: panels, caption boxes, SFX lettering, collage cut from course art. Still classroom-appropriate. |
 | 3 | Parallax Labs / Vela | Same as level 2 | Same as level 2 | Same as level 2 | Outside tools built for high school and up. The top of the dial. |
 
 Dial tokens (suggested defaults):
 
 | Token | L0 | L1 | L2 | L3 |
 |---|---|---|---|---|
-| `--fx-glow-strength` | 0 | 0.25 | 0.7 | 0.8 |
-| `--fx-grain-opacity` | 0 | 0.03 | 0.07 | 0.07 |
-| `--fx-shadow-depth` | soft | medium | deep | deep |
-| Glass blur | none | none | 12px | 12px |
+| `--stroke` (ink outline) | 0–1px | 2px | 4px | 4px |
+| `--drop` (hard offset shadow) | 0 | 4px | 8px | 8px |
+| Halftone dot opacity | 0 | 0.08 | 0.13 | 0.13 |
+| Blurred glow, glass blur | never | never | never | never |
+
+**Comic print, not neon.** At every level, depth comes from ink outlines,
+flat color, halftone and hard offset shadows (no blur). Blurred glows and
+frosted glass read as cheesy and are not used. Art is posterized to the
+palette, inked, and halftoned; collage pieces get an ink border and a hard
+shadow.
 
 **Broad brands stay calm.** A brand that covers all grades (TK–12 and its
-stakeholders) stays at level 0–1 as a whole, with no glow. The edgy layer is
+stakeholders) stays at level 0–1 as a whole. The edgy layer is
 applied per course or grade band inside it, never to the umbrella brand.
 
 ## 4. Placing something new
