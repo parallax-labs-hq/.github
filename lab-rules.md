@@ -65,6 +65,9 @@ rosters, grades or photos. No secrets (`.env`, keys, tokens, passwords).
   `198.51.100.0/24`, `203.0.113.0/24` (RFC 5737); IPv6 `2001:db8::/32`
   (RFC 3849); MACs `00:00:5E:00:53:xx` (RFC 7042); domains under `.example`
   (RFC 2606).
+  Exception (approved by parallax 2026-12-12): a guide's addressing plan for
+  a closed lab may use a private RFC 1918 range (Vela uses `192.168.88.0/24`).
+  Addresses from any real network still never go in a repo.
 - Check `git diff --staged` before every commit.
 - If real data is ever committed, stop and tell parallax. Deleting it in a new
   commit does not remove it from history.
