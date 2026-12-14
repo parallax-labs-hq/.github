@@ -31,7 +31,10 @@ lab owner (parallax). Claude drafts, researches and keeps docs consistent.
 
 ## 3. Collaboration
 
-- **Never improvise names.** Propose names and wait for approval.
+- **Names: Claude picks, parallax can veto** (parallax, 2026-12-13; replaces
+  "propose and wait"). Claude picks a name and proceeds, logging every new
+  name in the repo's names list (Vela: `docs/names-to-confirm.md`) so
+  parallax can veto it or rename everything in one pass later.
 - **Ask before changing any recorded decision.**
 - Small, reviewable changes, one topic per commit.
 - Explain every git command used (see section 7).
@@ -116,7 +119,8 @@ Never `git push --force` to `main` without asking first.
 
 ## 8. Phases and handoffs
 
-- One chat per phase. Each phase ends by answering the next phase's open
+- One project thread per phase or workstream (agreed 2026-12-10; replaces
+  "one chat per phase"). Each phase ends by answering the next phase's open
   questions, updating docs, and writing `handoffs/phase-<next>.md`.
 - Lasting decisions get an ADR in `docs/decisions/`.
 
