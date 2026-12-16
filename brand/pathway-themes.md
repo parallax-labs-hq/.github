@@ -32,6 +32,19 @@ The course pathway reads left to right along the gradient:
 | 2 | Networking (e.g. AP Networking) | Cyan → purple segment | BLUE ↔ PURPLE |
 | 3 | Cybersecurity (e.g. AP Cybersecurity) | Purple → magenta segment | Toward RED (magenta) |
 
+### Course site colors (2026-12-16)
+
+Each course's student site takes one stop of the pathway gradient, in order:
+
+| Step | Course site | Lean (`--lean`, `--lean-2`) |
+|---|---|---|
+| 1 | AP CSP | cyan `#22d3ee` → blue `#3b82f6` |
+| 2 | AP Networking | purple `#a78bfa` → violet `#8b5cf6` |
+| 3 | AP Cybersecurity | pink `#f472d0` → red `#f43f5e` |
+
+Red vs blue lives inside the labs (team colors and icons), not in the course
+colors. Course art (hero, title, board backgrounds) follows the same stops.
+
 ### Track leans
 
 | | Networking | Cybersecurity |
