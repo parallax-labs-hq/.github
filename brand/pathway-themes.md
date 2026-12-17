@@ -34,10 +34,11 @@ The course pathway reads left to right along the gradient:
 
 ### Course site colors (2026-12-16)
 
-Each course's student site takes one stop of the pathway gradient, in order:
+Each course's student site takes one stop of the pathway gradient, in order (the middle-school feeder ECS gets the whole gradient). Gradients are always written as arrows with every stop's percentage, e.g. `#hex (0%) → #hex (N%) → #hex (100%)` (parallax 2026-12-17):
 
 | Step | Course site | Lean (`--lean`, `--lean-2`) |
 |---|---|---|
+| MS feeder | ECS (Exploring Computer Science, grade 8) | OFFICIAL GRADIENT (parallax 2026-12-17): the entire brand gradient, `#22d3ee (0%) → #a78bfa (55%) → #f472d0 (100%)` (`linear-gradient(90deg, #22d3ee 0%, #a78bfa 55%, #f472d0 100%)`): cyan → purple → pink, the whole pathway before it narrows. Gadget accent brass `#d8a24a`. Use it in CSS, art prompts, labs and handouts. |
 | 1 | AP CSP | OFFICIAL GRADIENT (parallax 2026-12-17): `linear-gradient(90deg, #22d3ee, #38bdf8 50%, #6366f1)`: cyan → sky → indigo (points toward AP Networking). Accent `#22d3ee`, second `#3b82f6`. Use it in CSS, art prompts, labs and handouts. |
 | 2 | AP Networking | OFFICIAL GRADIENT (parallax 2026-12-17): `linear-gradient(90deg, #60a5fa, #8b5cf6 50%, #a855f7)`: blue → violet → vivid purple (the cyan-to-purple pathway step). Accent `#a78bfa`, second `#8b5cf6`. Use it in CSS, art prompts, labs and handouts. |
 | 3 | AP Cybersecurity | OFFICIAL GRADIENT (parallax 2026-12-17): `linear-gradient(90deg, #d949f5, #f831f7 67%, #fc4db7)`: pink just past purple → neon sign pink (sampled from the hero's AUTHORIZED sign) → a soft warm pink. Accent `#f831f7`, highlight `#fe7ffe`; true red `#f43f5e` only on red-team elements. Use it in CSS, art prompts, labs and handouts. |
