@@ -42,6 +42,8 @@ Each course's student site takes one stop of the pathway gradient, in order:
 | 2 | AP Networking | OFFICIAL GRADIENT (parallax 2026-12-17): `linear-gradient(90deg, #60a5fa, #8b5cf6 50%, #a855f7)`: blue → violet → vivid purple (the cyan-to-purple pathway step). Accent `#a78bfa`, second `#8b5cf6`. Use it in CSS, art prompts, labs and handouts. |
 | 3 | AP Cybersecurity | OFFICIAL GRADIENT (parallax 2026-12-17): `linear-gradient(90deg, #d949f5, #f831f7 67%, #fc4db7)`: pink just past purple → neon sign pink (sampled from the hero's AUTHORIZED sign) → a soft warm pink. Accent `#f831f7`, highlight `#fe7ffe`; true red `#f43f5e` only on red-team elements. Use it in CSS, art prompts, labs and handouts. |
 
+**Team colors (parallax 2026-12-17).** Red team and blue team sit outside the brand palette and are used only for team things (team switch, red/blue dividers, team modes, lab team materials). Team red: base `#ba0021` (on dark screens `#d10a2e`). Team blue: base `#005a9c` (on dark screens `#0a6fc2`, text and thin lines `#3b94e8`). Never use them as a course color.
+
 Red vs blue lives inside the labs (team colors and icons), not in the course
 colors. Course art (hero, title, board backgrounds) follows the same stops.
 
