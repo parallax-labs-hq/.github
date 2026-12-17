@@ -40,7 +40,7 @@ Each course's student site takes one stop of the pathway gradient, in order:
 |---|---|---|
 | 1 | AP CSP | cyan `#22d3ee` → blue `#3b82f6` |
 | 2 | AP Networking | purple `#a78bfa` → violet `#8b5cf6` |
-| 3 | AP Cybersecurity | pink `#f472d0` → red `#f43f5e` |
+| 3 | AP Cybersecurity | purple-pink `#d97bdf` → pink `#f472d0` → a short tail into red `#f45897` (accent color pink `#f472d0`; true red `#f43f5e` only on red-team elements; parallax 2026-12-17) |
 
 Red vs blue lives inside the labs (team colors and icons), not in the course
 colors. Course art (hero, title, board backgrounds) follows the same stops.
