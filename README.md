@@ -14,6 +14,8 @@ the org that does not have its own.
 
 ## License
 
-[MIT](LICENSE). Copyright (c) 2026 Parallax Labs.
+Copyright (c) 2026 Parallax Labs. All rights reserved. Free to use in class and at
+home; no copying, changing, selling or republishing beyond what the
+[terms of use](LICENSE) allow.
 
 Drafted with **Claude** (Anthropic) as an AI assistant.
