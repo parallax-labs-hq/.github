@@ -13,5 +13,6 @@ policy and naming are made by the maintainer.
   especially the naming conventions and the data rule: no real network data,
   student information or secrets, ever.
 
-By contributing, you agree your contribution is released under the repo's MIT
-License.
+Parallax Labs owns its projects and does not use an open-source license. By
+contributing, you confirm the work is yours to give, and you allow Parallax
+Labs to use, change and publish it, under any terms, without payment.

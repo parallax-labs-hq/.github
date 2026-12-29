@@ -1,6 +1,6 @@
 # Parallax Labs
 
-*An independent project building open-source tools for students.*
+*An independent project building tools for students.*
 
 Parallax (seeing from two vantage points) names the lab: tools that let
 students see systems from both sides.
@@ -17,7 +17,8 @@ lab network; the same dashboard and case workflow in both.
 
 ## Principles
 
-- **Open source**, MIT licensed.
+- **Free to use** for teaching and learning. Parallax Labs keeps ownership; see
+  the `LICENSE` file in each repo.
 - **Assemble proven tools, build the teaching experience.**
 - **Authorized networks only.** Tools that monitor or attack networks are for
   authorized educational networks, with permission.

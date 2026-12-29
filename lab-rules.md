@@ -14,12 +14,18 @@ lab owner (parallax). Claude drafts, researches and keeps docs consistent.
   `p4r4114x`, the `parallax-labs-hq` org, and personal hosting/domains. Never
   a school account, school device, or school-side GitHub account.
 - Built on personal time and devices.
-- Classes adopt lab tools like any outside open-source tool (clone or fork the
-  public repo). Lessons that *use* the tools live on the school side, not here.
+- Classes adopt lab tools like any outside tool (download from the public
+  repo). Lessons that *use* the tools live on the school side, not here.
 
 ## 2. License and attribution
 
-- Every repo is **MIT licensed**, `Copyright (c) 2026 Parallax Labs`.
+- **Parallax Labs keeps ownership.** Every repo carries the Parallax Labs terms
+  of use as its `LICENSE` file, `Copyright (c) 2026 Parallax Labs. All rights
+  reserved.` The work is free to use for teaching and learning; copying,
+  changing, selling or republishing beyond that needs permission. (parallax,
+  2026-12-29; replaces the MIT License. New repos copy `LICENSE` from `.github`.)
+- Third-party parts keep their own licenses and notices. Before adding one,
+  check that its license does not require our work to be open source.
 - Public naming: **"Parallax Labs · an independent project"**. Always use a
   qualifier. Several unrelated companies use "Parallax Labs" or "Parallax"
   (including Parallax Inc. and Sanctum Security's "Parallax" cyber range);
