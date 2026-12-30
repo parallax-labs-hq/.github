@@ -6,9 +6,8 @@ could let sandboxed tooling reach a real network, please report it privately.
 
 ## How to report
 
-Use GitHub's **private vulnerability reporting**: open the affected repo, go to
-the **Security** tab, and choose **Report a vulnerability**. Please do not open
-a public issue for security problems.
+Email contact@parallax-labs.org with "Security" in the subject. Please do not
+post security problems in public.
 
 Include what you found, how to reproduce it, and which version or commit.
 

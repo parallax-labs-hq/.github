@@ -5,10 +5,10 @@ Thanks for your interest in Parallax Labs.
 This is an independent, single-maintainer project. Decisions on pedagogy,
 policy and naming are made by the maintainer.
 
-- **Ideas and bugs:** open an issue in the relevant repo.
+- **Ideas and bugs:** email contact@parallax-labs.org.
 - **Security problems:** see [SECURITY.md](SECURITY.md); do not open a public
   issue.
-- **Code or doc changes:** open an issue first to discuss, then a pull request.
+- **Code or doc changes:** email first to discuss, then a pull request.
   Follow [lab-rules.md](https://github.com/parallax-labs-hq/.github/blob/main/lab-rules.md),
   especially the naming conventions and the data rule: no real network data,
   student information or secrets, ever.
