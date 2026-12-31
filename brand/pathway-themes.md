@@ -43,6 +43,16 @@ Each course's student site takes one stop of the pathway gradient, in order (the
 | 2 | AP Networking | OFFICIAL GRADIENT (parallax 2026-12-17, saturated pass): `#3b8cff (0%) → #9b30ff (50%) → #b026ff (100%)` (`linear-gradient(90deg, #3b8cff, #9b30ff 50%, #b026ff)`), replacing the under-saturated `#60a5fa (0%) → #8b5cf6 (50%) → #a855f7 (100%)`: blue → violet → vivid purple (the cyan-to-purple pathway step). Accent `#a78bfa`, second `#8b5cf6`. Use it in CSS, art prompts, labs and handouts. |
 | 3 | AP Cybersecurity | OFFICIAL GRADIENT (parallax 2026-12-17; kept after the saturation pass): `#d949f5 (0%) → #f831f7 (67%) → #fc4db7 (100%)` (`linear-gradient(90deg, #d949f5, #f831f7 67%, #fc4db7)`): pink just past purple → neon sign pink (sampled from the hero's AUTHORIZED sign) → a soft warm pink. Accent `#f831f7`, highlight `#fe7ffe`; true red `#f43f5e` only on red-team elements. Use it in CSS, art prompts, labs and handouts. |
 
+### Integrated Math courses (DRAFT, 2026-12-31, waiting for parallax)
+
+The three math courses share one look: dark room, graph paper, chalk-white line work, Lexend headings, and chalk yellow `#ffe08a` for the one plotted point. Each course has its own curve and its own in-order part of the palette. High school, so edge level 2. Style guides: parallax-labs.org/brands/integrated-math-1/ (Math 2 and Math 3 follow the same page).
+
+| Course | Curve | Draft gradient |
+|---|---|---|
+| Integrated Math 1 | Straight line | `#2dd4f0 (0%) → #6ea8ff (55%) → #a78bfa (100%)` |
+| Integrated Math 2 | Parabola | `#6ea8ff (0%) → #a78bfa (50%) → #d36bf0 (100%)` |
+| Integrated Math 3 | Wave | `#a78bfa (0%) → #e46bf0 (55%) → #ff6fc0 (100%)` |
+
 **Team colors (parallax 2026-12-17).** Red team and blue team sit outside the brand palette and are used only for team things (team switch, red/blue dividers, team modes, lab team materials). Team red: base `#ba0021` (on dark screens `#d10a2e`). Team blue: base `#005a9c` (on dark screens `#0a6fc2`, text and thin lines `#3b94e8`). Never use them as a course color. Scope so far: course sites and lab team materials; the Vela platform still uses the "Team colors keep their meaning" rule above until parallax says otherwise.
 
 Red vs blue lives inside the labs (team colors and icons), not in the course
